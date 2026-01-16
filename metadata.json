@@ -1,0 +1,7 @@
+{
+  "name": "Copy of im best ",
+  "description": "An AI-powered design tool that extracts spatial layouts from reference images and regenerates them with custom content and AI-generated backgrounds while maintaining strict structural fidelity.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
